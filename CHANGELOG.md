@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.3](https://github.com/Texarkanine/jekyll-auto-thumbnails/compare/v2.2.2...v2.2.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump addressable from 2.9.0 to 2.10.0 ([#79](https://github.com/Texarkanine/jekyll-auto-thumbnails/issues/79)) ([220236d](https://github.com/Texarkanine/jekyll-auto-thumbnails/commit/220236d467d5e4e60ed26a9306fee153f1aa345b))
+* **deps:** bump concurrent-ruby from 1.3.5 to 1.3.7 ([#80](https://github.com/Texarkanine/jekyll-auto-thumbnails/issues/80)) ([dccfb00](https://github.com/Texarkanine/jekyll-auto-thumbnails/commit/dccfb003818b6caf15b061a477d8a16c7299ac00))
+
 ## [2.2.2](https://github.com/Texarkanine/jekyll-auto-thumbnails/compare/v2.2.1...v2.2.2) (2026-11-28)
 
 
