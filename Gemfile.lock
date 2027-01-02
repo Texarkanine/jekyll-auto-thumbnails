@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    jekyll-auto-thumbnails (2.2.2)
+    jekyll-auto-thumbnails (2.2.3)
       jekyll (>= 4.0, < 5.0)
       nokogiri (~> 1.15)
 
@@ -175,7 +175,7 @@ GEM
     sass-embedded (1.96.0-x86_64-darwin)
       google-protobuf (~> 4.31)
     securerandom (0.4.1)
-    simplecov (1.3.3)
+    simplecov (1.3.2)
     simplecov-cobertura (4.0.0)
       rexml
       simplecov (~> 1.0)
